@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Waitlist &amp; Walk-In Queue</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top App Shell -->
+    <header>
+      <div>
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <div>
+            <div>
+              <span data-design-text-token="title-lg">TablePulse</span>
+              <span data-design-text-token="label-sm">CRM</span>
+            </div>
+            <p data-design-text-token="body-sm">Main St. Bistro · Dec 2, 2026</p>
+          </div>
+        </div>
+
+        <nav aria-label="Primary workspace navigation">
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+            <div role="tablist" aria-label="Workspace views">
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">table_restaurant</span>
+                <span data-design-text-token="label-md">Floor Plan</span>
+              </button>
+              <button role="tab" aria-selected="true">
+                <span aria-hidden="true">hourglass_top</span>
+                <span data-design-text-token="label-md">Waitlist</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">group</span>
+                <span data-design-text-token="label-md">Guest CRM</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">monitoring</span>
+                <span data-design-text-token="label-md">Analytics</span>
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <div>
+          <div>
+            <span data-design-text-token="mono-sm">Quoted Wait: 10–15 min</span>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button">
+            <span aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Walk-In</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Waitlist + Open Tables Matcher -->
+    <main>
+
+      <!-- Left: Live Waitlist Queue -->
+      <section aria-label="Waitlist Queue">
+        <div>
+          <div>
+            <h1 data-design-text-token="headline-md">Waitlist &amp; Walk-In Queue</h1>
+            <p data-design-text-token="body-sm">Send SMS table-ready alerts or assign parties directly to open floor tables.</p>
+          </div>
+          <div>
+            <span>Waiting (3)</span>
+            <span>Notified (1)</span>
+            <span>Seated (2)</span>
+          </div>
+        </div>
+
+        <div>
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Right: Available Floor Tables Ready to Assign -->
+      <aside aria-label="Available Floor Tables">
+        <div>
+          <span data-design-text-token="label-sm">Ready Now</span>
+          <h2 data-design-text-token="title-lg">Open Floor Tables</h2>
+          <p data-design-text-token="body-sm">Click a table to assign the selected waitlist party.</p>
+        </div>
+
+        <div>
+          <div>
+            <div>
+              <span>Table T2 · 2 Seats</span>
+              <span>Main Dining · Cleared 6m ago</span>
+            </div>
+            <button type="button">Assign</button>
+          </div>
+
+          <div>
+            <div>
+              <span>Table T5 · 2 Seats</span>
+              <span>Main Dining · Sanitized</span>
+            </div>
+            <button type="button">Assign</button>
+          </div>
+
+          <div>
+            <div>
+              <span>Table P3 · 4 Seats</span>
+              <span>Sunny Patio · Heater nearby</span>
+            </div>
+            <button type="button">Assign</button>
+          </div>
+
+          <div>
+            <div>
+              <span>Stools B2–B3 · 2 Seats</span>
+              <span>Burger Counter Bar</span>
+            </div>
+            <button type="button">Assign</button>
+          </div>
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+
+
+</body></html>

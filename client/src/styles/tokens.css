@@ -1,0 +1,142 @@
+/* ==========================================================================
+   TablePulse Bistro CRM — Design System Tokens (60-30-10 Warm Hospitality)
+   ========================================================================== */
+
+:root {
+  /* 60% Warm Cream Surface Polarity */
+  --color-background: #FFF8F6;
+  --color-on-background: #251914;
+  --color-surface: #FFF8F6;
+  --color-surface-dim: #EED5CD;
+  --color-surface-bright: #FFF8F6;
+
+  /* 30% Soft Sand / Parchment Surface Layers & Espresso Typography */
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FFF1EC;
+  --color-surface-container: #FFE9E2;
+  --color-surface-container-high: #FCE3DB;
+  --color-surface-container-highest: #F6DDD5;
+  --color-on-surface: #251914;
+  --color-surface-variant: #FEDBCF;
+  --color-on-surface-variant: #594139;
+  --color-outline: #8D7167;
+  --color-outline-variant: #E1BFB4;
+
+  /* 10% Burnt Tangerine & Toasted Walnut Accents */
+  --color-brand-flame: #F45D22;
+  --color-primary: #A43800;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #CB4A0A;
+  --color-on-primary-container: #FFFBFF;
+
+  --color-secondary: #845325;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FDBC84;
+  --color-on-secondary-container: #78491C;
+
+  --color-tertiary: #005CAC;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #E0EEFF;
+  --color-on-tertiary-container: #00315F;
+
+  /* Semantic Status Tokens */
+  --color-success: #1E6B45;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F2E0;
+  --color-on-success-container: #0B3D24;
+
+  --color-warning: #9A5B00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C2;
+  --color-on-warning-container: #4D2B00;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-inverse-surface: #3C2D28;
+  --color-inverse-on-surface: #FFEDE7;
+  --color-inverse-primary: #FFB59A;
+
+  /* Typography */
+  --font-display: "Red Hat Display", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Commissioner", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --layout-topbar-height: 68px;
+  --layout-queue-width: 310px;
+  --layout-inspector-width: 330px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-section: 32px;
+
+  /* Elevation & Depth */
+  --shadow-ambient: 0 4px 16px rgba(37, 25, 20, 0.08);
+  --shadow-modal: 0 18px 48px rgba(37, 25, 20, 0.18);
+
+  /* Shapes */
+  --radius-sm: 6px;
+  --radius-default: 10px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --motion-fast: 120ms ease-out;
+  --motion-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-exit: 160ms cubic-bezier(0.3, 0, 1, 1);
+}
+
+[data-theme="dark"] {
+  --color-background: #1D100C;
+  --color-on-background: #F6DDD5;
+  --color-surface: #1D100C;
+  --color-surface-dim: #170B07;
+  --color-surface-bright: #453630;
+  --color-surface-container-lowest: #251914;
+  --color-surface-container-low: #2A1C18;
+  --color-surface-container: #352722;
+  --color-surface-container-high: #41312C;
+  --color-surface-container-highest: #4E3B35;
+  --color-on-surface: #F6DDD5;
+  --color-surface-variant: #594139;
+  --color-on-surface-variant: #E1BFB4;
+  --color-outline: #A88A80;
+  --color-outline-variant: #594139;
+
+  --color-primary: #FFB59A;
+  --color-on-primary: #5A1B00;
+  --color-primary-container: #F16529;
+  --color-on-primary-container: #230600;
+
+  --color-secondary: #FAB981;
+  --color-on-secondary: #4C2700;
+  --color-secondary-container: #683C0F;
+  --color-on-secondary-container: #FDE2C8;
+
+  --color-tertiary: #A6C8FF;
+  --color-on-tertiary: #00315F;
+  --color-tertiary-container: #133B6D;
+  --color-on-tertiary-container: #DCEAFF;
+
+  --color-success: #6CD89B;
+  --color-success-container: #0F472B;
+  --color-on-success-container: #D3F2E0;
+
+  --color-warning: #FFD08A;
+  --color-warning-container: #553402;
+  --color-on-warning-container: #FFE8C2;
+
+  --color-error: #FFB4AB;
+  --color-error-container: #730D14;
+  --color-on-error-container: #FFDAD6;
+
+  --shadow-ambient: 0 6px 20px rgba(0, 0, 0, 0.35);
+}

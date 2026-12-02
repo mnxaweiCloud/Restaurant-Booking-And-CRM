@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Reservation Booking Form (Mobile)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Focused Mobile Task Flow Header -->
+    <header>
+      <div>
+        <a href="../host-command-center-mobile/HostCommandCenterMobile.html" aria-label="Back to Floor Plan">
+          <span aria-hidden="true">arrow_back</span>
+        </a>
+
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <span data-design-text-token="title-md">Main St. Bistro</span>
+        </div>
+
+        <span data-design-text-token="label-sm">Instant</span>
+      </div>
+    </header>
+
+    <!-- Single-Column Mobile Booking Form -->
+    <main>
+      <div>
+        <h1 data-design-text-token="display-lg-mobile">Book Your Table</h1>
+        <p data-design-text-token="body-sm">Select party size, time slot, and seating preference.</p>
+      </div>
+
+      <form onsubmit="confirmMobileBooking(event)">
+
+        <!-- Step 1: Party & Date -->
+        <section>
+          <h2 data-design-text-token="title-md">1. Party Size &amp; Date</h2>
+
+          <div>
+            <button type="button">2p</button>
+            <button type="button">4p</button>
+            <button type="button">6p</button>
+            <button type="button">8+</button>
+          </div>
+
+          <div>
+            <button type="button">
+              <span>TODAY</span>
+              <span>Dec 2</span>
+            </button>
+            <button type="button">
+              <span>THU</span>
+              <span>Dec 3</span>
+            </button>
+            <button type="button">
+              <span>FRI</span>
+              <span>Dec 4</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 2: Time & Seating -->
+        <section>
+          <h2 data-design-text-token="title-md">2. Time &amp; Seating</h2>
+
+          <div>
+            <button type="button">11:45 AM</button>
+            <button type="button">12:15 PM</button>
+            <button type="button">12:30 PM</button>
+            <button type="button">1:00 PM</button>
+          </div>
+
+          <div>
+            <button type="button">
+              <span aria-hidden="true">restaurant</span>
+              <span>Main</span>
+            </button>
+            <button type="button">
+              <span aria-hidden="true">wb_sunny</span>
+              <span>Patio</span>
+            </button>
+            <button type="button">
+              <span aria-hidden="true">lunch_dining</span>
+              <span>Bar</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 3: Guest Details -->
+        <section>
+          <h2 data-design-text-token="title-md">3. Guest Details</h2>
+          <div>
+            <label for="mg-name">Full Name</label>
+            <input type="text" required value="Clara Beaumont">
+          </div>
+          <div>
+            <label for="mg-phone">Mobile Phone</label>
+            <input type="tel" required value="(415) 742-8810">
+          </div>
+          <div>
+            <span>Gluten-Free Bun</span>
+            <span>Vegetarian</span>
+            <span>Birthday</span>
+          </div>
+        </section>
+
+      </form>
+    </main>
+
+    <!-- Sticky Bottom Summary & Confirm Bar -->
+    <footer>
+      <div>
+        <div>
+          <span data-design-text-token="label-sm">Reservation</span>
+          <span data-design-text-token="mono-md">Dec 2 · 12:30 PM · 4p</span>
+        </div>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" form="m-booking-form">
+          <span data-design-text-token="label-md">Confirm</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

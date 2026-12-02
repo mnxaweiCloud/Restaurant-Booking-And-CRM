@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Reservation Details &amp; Lookup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Focused Header -->
+    <header>
+      <div>
+        <a href="../host-command-center/HostCommandCenter.html">
+          <span aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to CRM</span>
+        </a>
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <span data-design-text-token="title-md">Main St. Bistro · Booking #TP-4829</span>
+        </div>
+        <span>Confirmed</span>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Booking Details + Edge States -->
+    <main>
+
+      <!-- Left: Confirmation Card & Special Occasion / Host Edge States -->
+      <section>
+
+        <div>
+          <div>
+            <div>
+              <span data-design-text-token="mono-sm">CONFIRMATION #TP-4829</span>
+              <h1 data-design-text-token="headline-lg">Clara Beaumont · 4 Guests</h1>
+              <p data-design-text-token="body-md">Today, Dec 2 at 12:30 PM · Main Dining Booth (Table T3)</p>
+            </div>
+            <div>
+              <span>
+                <span aria-hidden="true">cake</span>
+                Birthday
+              </span>
+              <span>
+                Gluten-Free Bun
+              </span>
+              <span>
+                $40 Deposit Paid
+              </span>
+            </div>
+          </div>
+
+          <!-- Booking Metadata Grid -->
+          <div>
+            <div>
+              <span>Date</span>
+              <span>Dec 2, 2026</span>
+            </div>
+            <div>
+              <span>Time</span>
+              <span>12:30 PM</span>
+            </div>
+            <div>
+              <span>Party</span>
+              <span>4 Guests</span>
+            </div>
+            <div>
+              <span>Phone</span>
+              <span>(415) 742-8810</span>
+            </div>
+          </div>
+
+          <!-- Guest & Host Actions -->
+          <div>
+            <button type="button">Modify Reservation</button>
+            <button type="button">Mark 15m Late</button>
+            <button type="button">Mark No-Show</button>
+            <button type="button">Cancel Booking</button>
+          </div>
+        </div>
+
+        <!-- Edge State Feedback Banner -->
+        <div>
+          <div>
+            <span aria-hidden="true">info</span>
+            <div>
+              <h2>Arrival Grace Window Active</h2>
+              <p>Table T3 is held for 15 minutes past 12:30 PM. Deposit is refundable up to 2 hours prior.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right: Guest Lookup & Edit Card -->
+      <aside>
+        <h2 data-design-text-token="title-lg">Booking Lookup</h2>
+        <p data-design-text-token="body-sm">Guests can enter their confirmation code or phone number to modify or cancel.</p>
+        <div>
+          <label for="lookup-code">Confirmation Code</label>
+          <input type="text" value="#TP-4829">
+        </div>
+        <div>
+          <label for="lookup-phone">Mobile Phone</label>
+          <input type="tel" value="(415) 742-8810">
+        </div>
+        <button type="button">Find Reservation</button>
+      </aside>
+
+    </main>
+
+    <!-- Edit Reservation Modal -->
+    <div role="dialog" aria-modal="true">
+      <div>
+        <div>
+          <h2>Modify #TP-4829</h2>
+          <button type="button"><span>close</span></button>
+        </div>
+        <div>
+          <div>
+            <label>New Time</label>
+            <input type="text" value="1:00 PM">
+          </div>
+          <div>
+            <label>Party Size</label>
+            <input type="text" value="4 Guests">
+          </div>
+        </div>
+        <div>
+          <button type="button">Cancel</button>
+          <button type="button">Save Changes</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+</body></html>

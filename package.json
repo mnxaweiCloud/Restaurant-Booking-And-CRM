@@ -1,0 +1,10 @@
+{
+  "name": "tablepulse-bistro-crm",
+  "private": true,
+  "scripts": {
+    "seed": "npm run seed --prefix server",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  }
+}

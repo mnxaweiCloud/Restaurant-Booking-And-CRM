@@ -1,0 +1,254 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Host Command Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top App Shell -->
+    <header>
+      <div>
+
+        <!-- Brand & Logo -->
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <div>
+            <div>
+              <span data-design-text-token="title-lg">TablePulse</span>
+              <span data-design-text-token="label-sm">CRM</span>
+            </div>
+            <p data-design-text-token="body-sm">
+              Main St. Bistro · Dec 2, 2026
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav aria-label="Primary workspace navigation">
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+            <div role="tablist" aria-label="Workspace views">
+              <button role="tab" aria-selected="true">
+                <span aria-hidden="true">table_restaurant</span>
+                <span data-design-text-token="label-md">Floor Plan</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-md">Bookings</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">group</span>
+                <span data-design-text-token="label-md">Guest CRM</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">monitoring</span>
+                <span data-design-text-token="label-md">Analytics</span>
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Service Period & Primary Action -->
+        <div>
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Service periods">
+              <button type="button" role="tab" aria-selected="true">
+                <span data-design-text-token="label-md">Lunch</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false">
+                <span data-design-text-token="label-md">Dinner</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <span aria-hidden="true"></span>
+            <span data-design-text-token="mono-sm">42 / 56 Covers</span>
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button">
+            <span aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">New Booking</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Command Center -->
+    <main>
+
+      <!-- LEFT COLUMN: Live Reservation Queue -->
+      <aside aria-label="Live Reservation Queue">
+        <div>
+          <h1 data-design-text-token="title-lg">Reservations</h1>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status">
+            <span data-design-text-token="mono-sm">7</span>
+          </span>
+        </div>
+
+        <!-- Search Input -->
+        <div>
+          <span aria-hidden="true">search</span>
+          <input type="search" placeholder="Search guest or table..." oninput="filterQueue()">
+        </div>
+
+        <!-- Status Filter Chips -->
+        <div role="group" aria-label="Filter reservations by status">
+          <button type="button">All</button>
+          <button type="button">Arriving</button>
+          <button type="button">Seated</button>
+          <button type="button">Waitlist</button>
+        </div>
+
+        <!-- Reservation List -->
+        <div>
+          <!-- Populated & interactive via JS -->
+        </div>
+      </aside>
+
+      <!-- CENTER COLUMN: Interactive Live Floor Plan -->
+      <section aria-label="Live Floor Plan">
+
+        <!-- KPI & Zone Controls Bar -->
+        <div>
+          <div role="group" aria-label="Floor zones">
+            <button type="button">All Zones</button>
+            <button type="button">Main Dining</button>
+            <button type="button">Sunny Patio</button>
+            <button type="button">Counter Bar</button>
+          </div>
+
+          <!-- Compact KPI Metrics -->
+          <div>
+            <div>
+              <span aria-hidden="true">schedule</span>
+              <span data-design-text-token="body-sm">Avg Turn:</span>
+              <span data-design-text-token="mono-sm">48m</span>
+            </div>
+            <div>
+              <span aria-hidden="true">hourglass_top</span>
+              <span data-design-text-token="body-sm">Wait:</span>
+              <span data-design-text-token="mono-sm">10m</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floor Plan Canvas -->
+        <div>
+
+          <!-- Status Legend -->
+          <div>
+            <h2 data-design-text-token="headline-md">Floor Overview</h2>
+            <div>
+              <div>
+                <span aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Available</span>
+              </div>
+              <div>
+                <span aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Seated</span>
+              </div>
+              <div>
+                <span aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Reserved</span>
+              </div>
+              <div>
+                <span aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Overdue</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone 1: Main Dining -->
+          <div data-zone="main">
+            <div>
+              <span data-design-text-token="label-md">Main Dining Room</span>
+              <span data-design-text-token="mono-sm">6 Tables · 22 Seats</span>
+            </div>
+            <div>
+              <!-- Tables T1-T6 rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Zone 2: Sunny Patio -->
+          <div data-zone="patio">
+            <div>
+              <span data-design-text-token="label-md">Sunny Patio</span>
+              <span data-design-text-token="mono-sm">4 Tables · 14 Seats</span>
+            </div>
+            <div>
+              <!-- Tables P1-P4 rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Zone 3: Counter Bar -->
+          <div data-zone="bar">
+            <div>
+              <span data-design-text-token="label-md">Burger Counter Bar</span>
+              <span data-design-text-token="mono-sm">4 Stools · Walk-in Friendly</span>
+            </div>
+            <div>
+              <!-- Stools B1-B4 rendered by JS -->
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Guest Quick-Peek & Table Inspector -->
+      <aside aria-label="Guest Quick-Peek Inspector">
+        <div>
+          <!-- Populated dynamically by JS -->
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- New Booking Modal -->
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div>
+        <div>
+          <h2 data-design-text-token="headline-md">New Lunch Booking</h2>
+          <button type="button" aria-label="Close booking dialog">
+            <span aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form onsubmit="submitBooking(event)">
+          <div>
+            <label for="b-name">Guest Name</label>
+            <input type="text" required placeholder="e.g. Clara Beaumont">
+          </div>
+          <div>
+            <div>
+              <label for="b-time">Time</label>
+              <input type="text" value="1:00 PM" required>
+            </div>
+            <div>
+              <label for="b-covers">Party Size</label>
+              <select>
+                <option value="2">2 Guests</option>
+                <option value="4" selected>4 Guests</option>
+                <option value="6">6 Guests</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="b-note">Dietary / Seating Note</label>
+            <input type="text" placeholder="e.g. Patio table preferred">
+          </div>
+          <div>
+            <button type="button">Cancel</button>
+            <button type="submit">Confirm Booking</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+
+
+</body></html>

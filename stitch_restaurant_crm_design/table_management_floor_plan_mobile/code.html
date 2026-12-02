@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Table Management Floor Plan (Mobile)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile App Header -->
+    <header>
+      <div>
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <div>
+            <span data-design-text-token="title-md">Floor Setup</span>
+            <span data-design-text-token="body-sm">14 Tables · 40 Seats</span>
+          </div>
+        </div>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button">
+          <span aria-hidden="true">add</span>
+          <span data-design-text-token="label-md">Table</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main>
+
+      <!-- Zone Filter Pills -->
+      <div>
+        <button type="button">All Zones</button>
+        <button type="button">Main Dining</button>
+        <button type="button">Sunny Patio</button>
+        <button type="button">Bar</button>
+      </div>
+
+      <!-- 2-Column Spatial Table Grid -->
+      <div>
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Selected Table Editor Card -->
+      <section aria-label="Selected Table Settings">
+        <div>
+          <div>
+            <span data-design-text-token="label-sm">Editing Table</span>
+            <h2 data-design-text-token="headline-md">Table T3</h2>
+          </div>
+          <span>Online</span>
+        </div>
+
+        <div>
+          <div>
+            <label for="m-seats">Seats</label>
+            <select onchange="updateMobileTable()">
+              <option value="1">1 Seat</option>
+              <option value="2">2 Seats</option>
+              <option value="4" selected>4 Seats</option>
+              <option value="6">6 Seats</option>
+            </select>
+          </div>
+          <div>
+            <label for="m-shape">Shape</label>
+            <select onchange="updateMobileTable()">
+              <option value="Booth" selected>Booth</option>
+              <option value="Square">Square</option>
+              <option value="Round">Round</option>
+              <option value="Stool">Stool</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <span>Availability</span>
+          <div>
+            <button type="button">Online</button>
+            <button type="button">Walk-in</button>
+            <button type="button">Blocked</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Navigation Bar -->
+    <nav aria-label="Bottom app navigation">
+      <div>
+        <a href="../host-command-center-mobile/HostCommandCenterMobile.html">
+          <span aria-hidden="true">table_restaurant</span>
+          <span data-design-text-token="label-sm">Host</span>
+        </a>
+        <a href="TableManagementFloorPlanMobile.html">
+          <span aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-sm">Setup</span>
+        </a>
+        <a href="../reservation-booking-mobile/ReservationBookingFormMobile.html">
+          <span aria-hidden="true">calendar_add_on</span>
+          <span data-design-text-token="label-sm">Book</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+
+</body></html>

@@ -1,0 +1,312 @@
+/* ==========================================================================
+   TablePulse Bistro CRM — Design System Tokens
+   Source: tablepulse_bistro_crm_design_system.md
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     Colors: Brand & Semantic Status
+     ------------------------------------------------------------------------ */
+  --color-brand-flame: #F45D22;
+
+  --color-success: #1E6B45;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F2E0;
+  --color-on-success-container: #0B3D24;
+
+  --color-warning: #9A5B00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C2;
+  --color-on-warning-container: #4D2B00;
+
+  /* ------------------------------------------------------------------------
+     Colors: Light Mode (Default Operational Polarity)
+     ------------------------------------------------------------------------ */
+  --color-primary: #A43800;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #CB4A0A;
+  --color-on-primary-container: #FFFBFF;
+
+  --color-secondary: #845325;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FDBC84;
+  --color-on-secondary-container: #78491C;
+
+  --color-tertiary: #005CAC;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #0075D7;
+  --color-on-tertiary-container: #FEFCFF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #FFF8F6;
+  --color-on-background: #251914;
+
+  --color-surface: #FFF8F6;
+  --color-surface-dim: #EED5CD;
+  --color-surface-bright: #FFF8F6;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FFF1EC;
+  --color-surface-container: #FFE9E2;
+  --color-surface-container-high: #FCE3DB;
+  --color-surface-container-highest: #F6DDD5;
+  --color-on-surface: #251914;
+
+  --color-surface-variant: #FEDBCF;
+  --color-on-surface-variant: #594139;
+
+  --color-outline: #8D7167;
+  --color-outline-variant: #E1BFB4;
+
+  --color-inverse-surface: #3C2D28;
+  --color-inverse-on-surface: #FFEDE7;
+  --color-inverse-primary: #FFB59A;
+
+  /* ------------------------------------------------------------------------
+     Typography: Font Families
+     ------------------------------------------------------------------------ */
+  --font-display: "Red Hat Display", sans-serif;
+  --font-sans: "Commissioner", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* ------------------------------------------------------------------------
+     Typography: Scale Tokens
+     ------------------------------------------------------------------------ */
+  /* display-lg */
+  --text-display-lg-font-family: "Red Hat Display", sans-serif;
+  --text-display-lg-font-size: 36px;
+  --text-display-lg-font-weight: 700;
+  --text-display-lg-line-height: 42px;
+  --text-display-lg-letter-spacing: -0.5px;
+
+  /* display-lg-mobile */
+  --text-display-lg-mobile-font-family: "Red Hat Display", sans-serif;
+  --text-display-lg-mobile-font-size: 28px;
+  --text-display-lg-mobile-font-weight: 700;
+  --text-display-lg-mobile-line-height: 34px;
+  --text-display-lg-mobile-letter-spacing: -0.25px;
+
+  /* headline-lg */
+  --text-headline-lg-font-family: "Red Hat Display", sans-serif;
+  --text-headline-lg-font-size: 24px;
+  --text-headline-lg-font-weight: 700;
+  --text-headline-lg-line-height: 30px;
+  --text-headline-lg-letter-spacing: -0.25px;
+
+  /* headline-md */
+  --text-headline-md-font-family: "Red Hat Display", sans-serif;
+  --text-headline-md-font-size: 20px;
+  --text-headline-md-font-weight: 600;
+  --text-headline-md-line-height: 26px;
+  --text-headline-md-letter-spacing: -0.1px;
+
+  /* title-lg */
+  --text-title-lg-font-family: "Red Hat Display", sans-serif;
+  --text-title-lg-font-size: 18px;
+  --text-title-lg-font-weight: 600;
+  --text-title-lg-line-height: 24px;
+  --text-title-lg-letter-spacing: 0px;
+
+  /* title-md */
+  --text-title-md-font-family: "Commissioner", sans-serif;
+  --text-title-md-font-size: 15px;
+  --text-title-md-font-weight: 600;
+  --text-title-md-line-height: 20px;
+  --text-title-md-letter-spacing: 0px;
+
+  /* body-md */
+  --text-body-md-font-family: "Commissioner", sans-serif;
+  --text-body-md-font-size: 14px;
+  --text-body-md-font-weight: 400;
+  --text-body-md-line-height: 20px;
+  --text-body-md-letter-spacing: 0px;
+
+  /* body-sm */
+  --text-body-sm-font-family: "Commissioner", sans-serif;
+  --text-body-sm-font-size: 12px;
+  --text-body-sm-font-weight: 400;
+  --text-body-sm-line-height: 16px;
+  --text-body-sm-letter-spacing: 0.1px;
+
+  /* label-lg */
+  --text-label-lg-font-family: "Commissioner", sans-serif;
+  --text-label-lg-font-size: 14px;
+  --text-label-lg-font-weight: 600;
+  --text-label-lg-line-height: 18px;
+  --text-label-lg-letter-spacing: 0.1px;
+
+  /* label-md */
+  --text-label-md-font-family: "Commissioner", sans-serif;
+  --text-label-md-font-size: 12px;
+  --text-label-md-font-weight: 600;
+  --text-label-md-line-height: 16px;
+  --text-label-md-letter-spacing: 0.2px;
+
+  /* label-sm */
+  --text-label-sm-font-family: "Commissioner", sans-serif;
+  --text-label-sm-font-size: 11px;
+  --text-label-sm-font-weight: 600;
+  --text-label-sm-line-height: 14px;
+  --text-label-sm-letter-spacing: 0.3px;
+
+  /* mono-md */
+  --text-mono-md-font-family: "Red Hat Mono", monospace;
+  --text-mono-md-font-size: 13px;
+  --text-mono-md-font-weight: 500;
+  --text-mono-md-line-height: 18px;
+  --text-mono-md-letter-spacing: 0px;
+
+  /* mono-sm */
+  --text-mono-sm-font-family: "Red Hat Mono", monospace;
+  --text-mono-sm-font-size: 11px;
+  --text-mono-sm-font-weight: 500;
+  --text-mono-sm-line-height: 14px;
+  --text-mono-sm-letter-spacing: 0.1px;
+
+  /* ------------------------------------------------------------------------
+     Layout & Spacing
+     ------------------------------------------------------------------------ */
+  --layout-topbar-height: 64px;
+  --layout-queue-width: 300px;
+  --layout-inspector-width: 320px;
+  --breakpoint-desktop: 1024px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  /* ------------------------------------------------------------------------
+     Elevation & Depth
+     ------------------------------------------------------------------------ */
+  --shadow-ambient: 0 4px 16px rgba(37, 25, 20, 0.08);
+
+  /* ------------------------------------------------------------------------
+     Shapes (Border Radius)
+     ------------------------------------------------------------------------ */
+  --radius-sm: 6px;
+  --radius-default: 10px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ------------------------------------------------------------------------
+     Motion & Micro-interaction
+     ------------------------------------------------------------------------ */
+  --motion-state-change-duration: 120ms;
+  --motion-state-change-delay: 0ms;
+  --motion-state-change-timing-function: ease-out;
+  --motion-state-change: 120ms ease-out 0ms;
+
+  --motion-surface-enter-duration: 220ms;
+  --motion-surface-enter-delay: 0ms;
+  --motion-surface-enter-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  --motion-surface-enter: 220ms cubic-bezier(0.2, 0, 0, 1) 0ms;
+
+  --motion-surface-exit-duration: 160ms;
+  --motion-surface-exit-delay: 0ms;
+  --motion-surface-exit-timing-function: cubic-bezier(0.3, 0, 1, 1);
+  --motion-surface-exit: 160ms cubic-bezier(0.3, 0, 1, 1) 0ms;
+}
+
+/* ==========================================================================
+   Dark Mode (Low-Light Evening Dinner Service)
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-primary: #FFB59A;
+  --color-on-primary: #5A1B00;
+  --color-primary-container: #F16529;
+  --color-on-primary-container: #230600;
+
+  --color-secondary: #FAB981;
+  --color-on-secondary: #4C2700;
+  --color-secondary-container: #683C0F;
+  --color-on-secondary-container: #E7A872;
+
+  --color-tertiary: #A6C8FF;
+  --color-on-tertiary: #00315F;
+  --color-tertiary-container: #3492FB;
+  --color-on-tertiary-container: #001027;
+
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+
+  --color-background: #1D100C;
+  --color-on-background: #F6DDD5;
+
+  --color-surface: #1D100C;
+  --color-surface-dim: #1D100C;
+  --color-surface-bright: #453630;
+  --color-surface-container-lowest: #170B07;
+  --color-surface-container-low: #251914;
+  --color-surface-container: #2A1C18;
+  --color-surface-container-high: #352722;
+  --color-surface-container-highest: #41312C;
+  --color-on-surface: #F6DDD5;
+
+  --color-surface-variant: #594139;
+  --color-on-surface-variant: #E1BFB4;
+
+  --color-outline: #A88A80;
+  --color-outline-variant: #594139;
+
+  --color-inverse-surface: #F6DDD5;
+  --color-inverse-on-surface: #3C2D28;
+  --color-inverse-primary: #A83900;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-primary: #FFB59A;
+    --color-on-primary: #5A1B00;
+    --color-primary-container: #F16529;
+    --color-on-primary-container: #230600;
+
+    --color-secondary: #FAB981;
+    --color-on-secondary: #4C2700;
+    --color-secondary-container: #683C0F;
+    --color-on-secondary-container: #E7A872;
+
+    --color-tertiary: #A6C8FF;
+    --color-on-tertiary: #00315F;
+    --color-tertiary-container: #3492FB;
+    --color-on-tertiary-container: #001027;
+
+    --color-error: #FFB4AB;
+    --color-on-error: #690005;
+    --color-error-container: #93000A;
+    --color-on-error-container: #FFDAD6;
+
+    --color-background: #1D100C;
+    --color-on-background: #F6DDD5;
+
+    --color-surface: #1D100C;
+    --color-surface-dim: #1D100C;
+    --color-surface-bright: #453630;
+    --color-surface-container-lowest: #170B07;
+    --color-surface-container-low: #251914;
+    --color-surface-container: #2A1C18;
+    --color-surface-container-high: #352722;
+    --color-surface-container-highest: #41312C;
+    --color-on-surface: #F6DDD5;
+
+    --color-surface-variant: #594139;
+    --color-on-surface-variant: #E1BFB4;
+
+    --color-outline: #A88A80;
+    --color-outline-variant: #594139;
+
+    --color-inverse-surface: #F6DDD5;
+    --color-inverse-on-surface: #3C2D28;
+    --color-inverse-primary: #A83900;
+  }
+}

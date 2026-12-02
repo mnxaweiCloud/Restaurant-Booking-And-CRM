@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Host Command Center (Mobile)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile App Header -->
+    <header>
+      <div>
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <div>
+            <span data-design-text-token="title-md">TablePulse</span>
+            <span data-design-text-token="body-sm">Lunch · 42/56 Covers</span>
+          </div>
+        </div>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button">
+          <span aria-hidden="true">add</span>
+          <span data-design-text-token="label-md">Book</span>
+        </button>
+      </div>
+
+      <!-- Segmented View Switcher (Floor / Queue / Guest) -->
+      <div role="tablist" aria-label="Mobile command views">
+        <button type="button" role="tab" aria-selected="true">Floor</button>
+        <button type="button" role="tab" aria-selected="false">Queue (7)</button>
+        <button type="button" role="tab" aria-selected="false">Guest</button>
+      </div>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main>
+
+      <!-- VIEW 1: Floor Plan -->
+      <section>
+        <!-- Zone Filter Pills -->
+        <div>
+          <button type="button">All Zones</button>
+          <button type="button">Main Dining</button>
+          <button type="button">Patio</button>
+          <button type="button">Bar</button>
+        </div>
+
+        <!-- 2-Column Mobile Table Grid -->
+        <div>
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 2: Live Reservation Queue -->
+      <section>
+        <div>
+          <span aria-hidden="true">search</span>
+          <input type="search" placeholder="Search guest or table..." oninput="renderMobileQueue()">
+        </div>
+        <div>
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 3: Guest Quick-Peek Inspector -->
+      <section>
+        <div>
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Navigation Bar -->
+    <nav aria-label="Bottom app navigation">
+      <div>
+        <a href="HostCommandCenterMobile.html">
+          <span aria-hidden="true">table_restaurant</span>
+          <span data-design-text-token="label-sm">Host</span>
+        </a>
+        <a href="../table-management-mobile/TableManagementFloorPlanMobile.html">
+          <span aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-sm">Setup</span>
+        </a>
+        <a href="../reservation-booking-mobile/ReservationBookingFormMobile.html">
+          <span aria-hidden="true">calendar_add_on</span>
+          <span data-design-text-token="label-sm">Book</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+
+</body></html>

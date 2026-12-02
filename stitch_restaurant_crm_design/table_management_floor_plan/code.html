@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TablePulse — Table Management Floor Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body>
+  <div data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top App Shell (Shell Parity with HostCommandCenter) -->
+    <header>
+      <div>
+
+        <!-- Brand & Logo -->
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GibMP1s9AxaculzTfwuFm0Fh1YGPuk5W7dL3CMLkawcxhWA07QnY59Ssp6AhUMOVi-CZabIgoH3y4wW1JD97QNjibWzNgTN5rPVHN1_6xxXCvMbb38tsKnmfrO8J7pifsd-Mi1uKIXnjZ9OpHw0EBtE7XhDnj8VIEmUT692q51xiXS_BlwP3vtJrDJMSO1uoz5PQH8gVf2ZwBQBe2FlZSiS1sHkOeECC8ZLl188iv-qm0S4w8_wccKLm" alt="Lunch Bistro logo">
+          <div>
+            <div>
+              <span data-design-text-token="title-lg">TablePulse</span>
+              <span data-design-text-token="label-sm">CRM</span>
+            </div>
+            <p data-design-text-token="body-sm">
+              Main St. Bistro · Dec 2, 2026
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary Navigation Tabs -->
+        <nav aria-label="Primary workspace navigation">
+          <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+            <div role="tablist" aria-label="Workspace views">
+              <button role="tab" aria-selected="true">
+                <span aria-hidden="true">table_restaurant</span>
+                <span data-design-text-token="label-md">Floor Plan</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-md">Bookings</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">group</span>
+                <span data-design-text-token="label-md">Guest CRM</span>
+              </button>
+              <button role="tab" aria-selected="false">
+                <span aria-hidden="true">monitoring</span>
+                <span data-design-text-token="label-md">Analytics</span>
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Service Period & Primary Action -->
+        <div>
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Service periods">
+              <button type="button" role="tab" aria-selected="true">
+                <span data-design-text-token="label-md">Lunch</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false">
+                <span data-design-text-token="label-md">Dinner</span>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <span aria-hidden="true"></span>
+            <span data-design-text-token="mono-sm">14 Tables · 40 Seats</span>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button">
+            <span aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Table</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Table Management Layout -->
+    <main>
+
+      <!-- LEFT COLUMN: Floor Sections & Server Assignment -->
+      <aside aria-label="Floor Sections and Servers">
+        <div>
+          <h1 data-design-text-token="title-lg">Floor Setup</h1>
+          <p data-design-text-token="body-sm">Configure zones, server sections, and online capacity.</p>
+        </div>
+
+        <!-- Section List -->
+        <div>
+          <span data-design-text-token="label-sm">Active Zones</span>
+
+          <button type="button">
+            <div>
+              <span data-design-text-token="title-md">All Floor Zones</span>
+              <span data-design-text-token="mono-sm">14 Tables · 40 Seats</span>
+            </div>
+            <span aria-hidden="true">grid_view</span>
+          </button>
+
+          <button type="button">
+            <div>
+              <span data-design-text-token="title-md">Main Dining</span>
+              <span data-design-text-token="mono-sm">6 Tables · Maya Lin</span>
+            </div>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <button type="button">
+            <div>
+              <span data-design-text-token="title-md">Sunny Patio</span>
+              <span data-design-text-token="mono-sm">4 Tables · Carlos R.</span>
+            </div>
+            <span aria-hidden="true"></span>
+          </button>
+
+          <button type="button">
+            <div>
+              <span data-design-text-token="title-md">Counter Bar</span>
+              <span data-design-text-token="mono-sm">4 Stools · Samira K.</span>
+            </div>
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <!-- Quick Layout Tools -->
+        <div>
+          <span data-design-text-token="label-sm">Layout Actions</span>
+          <button type="button">
+            <span aria-hidden="true">join_inner</span>
+            <span data-design-text-token="label-md">Merge Adjacent Tables</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- CENTER COLUMN: Spatial Floor Map -->
+      <section aria-label="Spatial Floor Map">
+
+        <!-- Map Header & Legend -->
+        <div>
+          <div>
+            <h2 data-design-text-token="headline-md">Spatial Floor Map</h2>
+            <p data-design-text-token="body-sm">Select any table to edit capacity, shape, server section, or online availability.</p>
+          </div>
+          <div>
+            <div>
+              <span aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">Bookable Online</span>
+            </div>
+            <div>
+              <span aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">Walk-in Only</span>
+            </div>
+            <div>
+              <span aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">Blocked</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Floor Grid -->
+        <div>
+
+          <!-- Main Dining Spatial Zone -->
+          <div data-zone="main">
+            <div>
+              <div>
+                <span aria-hidden="true">restaurant</span>
+                <span data-design-text-token="label-md">Main Dining Room · Window &amp; Booths</span>
+              </div>
+              <span data-design-text-token="mono-sm">Server: Maya Lin</span>
+            </div>
+            <div>
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Sunny Patio Spatial Zone -->
+          <div data-zone="patio">
+            <div>
+              <div>
+                <span aria-hidden="true">wb_sunny</span>
+                <span data-design-text-token="label-md">Sunny Patio · Outdoor Terrace</span>
+              </div>
+              <span data-design-text-token="mono-sm">Server: Carlos R.</span>
+            </div>
+            <div>
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Counter Bar Spatial Zone -->
+          <div data-zone="bar">
+            <div>
+              <div>
+                <span aria-hidden="true">lunch_dining</span>
+                <span data-design-text-token="label-md">Burger Counter Bar</span>
+              </div>
+              <span data-design-text-token="mono-sm">Server: Samira K.</span>
+            </div>
+            <div>
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Table Configuration Inspector -->
+      <aside aria-label="Table Properties Inspector">
+        <div>
+          <!-- Populated dynamically by JS -->
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+
+
+</body></html>

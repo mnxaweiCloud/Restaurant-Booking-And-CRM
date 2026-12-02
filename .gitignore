@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+server/.env
+client/.env
+.env.local
+.env.*.local
+.vercel
+.mongodb-binaries/
+.mongodb-data/
+*.log
